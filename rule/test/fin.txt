@@ -1,4 +1,4 @@
-# Total: 4288 rules
+# Total: 4289 rules
 # ==================================================================
 AND,((DOMAIN-KEYWORD, -misc-), (DOMAIN-SUFFIX, zijieapi.com))
 AND,((DOMAIN-KEYWORD, adx-), (DOMAIN-SUFFIX, statisticslinks.com))
@@ -9,7 +9,7 @@ AND,((IP-CIDR,111.225.147.191/32,no-resolve),(DEST-PORT,6443))
 AND,((IP-CIDR,111.63.61.101/32,no-resolve),(DEST-PORT,6443))
 AND,((IP-CIDR,220.243.141.0/32,no-resolve),(DEST-PORT,6443))
 DOMAIN,1194c00001-0.m.ctrmi.cn
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,abema-adx.ameba.jp
 DOMAIN,abyss.cyapi.cn
 DOMAIN,acs4baichuan.m.taobao.com
@@ -3688,6 +3688,7 @@ IP-CIDR,153.3.3.226/32,no-resolve
 IP-CIDR,154.199.255.184/32,no-resolve
 IP-CIDR,154.204.32.99/32,no-resolve
 IP-CIDR,154.223.16.232/32,no-resolve
+IP-CIDR,154.7.80.158/32,no-resolve
 IP-CIDR,156.233.32.123/32,no-resolve
 IP-CIDR,156.245.23.49/32,no-resolve
 IP-CIDR,157.90.183.248/32,no-resolve
