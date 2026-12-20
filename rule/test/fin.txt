@@ -1,4 +1,4 @@
-# Total: 4289 rules
+# Total: 4293 rules
 # ==================================================================
 AND,((DOMAIN-KEYWORD, -misc-), (DOMAIN-SUFFIX, zijieapi.com))
 AND,((DOMAIN-KEYWORD, adx-), (DOMAIN-SUFFIX, statisticslinks.com))
@@ -163,6 +163,7 @@ DOMAIN,ddacn6pr5v0tl.cloudfront.net
 DOMAIN,dig.bdurl.net
 DOMAIN,dispatcher.360in.com
 DOMAIN,dm.bytedance.com
+DOMAIN,dm.wo.com.cn
 DOMAIN,dns.alidns.com
 DOMAIN,dns.jd.com
 DOMAIN,dns.weixin.qq.com.cn
@@ -366,6 +367,7 @@ DOMAIN,tracking.adx.xlqeai.com
 DOMAIN,tracking.intl.miui.com
 DOMAIN,trk.pinterest.com
 DOMAIN,tunion-api.m.taobao.com
+DOMAIN,typdm.tydevice.com
 DOMAIN,union.macoms.la
 DOMAIN,upload.luckyorange.net
 DOMAIN,ups.ksmobile.net
@@ -392,6 +394,7 @@ DOMAIN,yt-adp.nosdn.127.net
 DOMAIN,yt-adp.ws.126.net
 DOMAIN,zgsdk.zhugeio.com
 DOMAIN,zhanzhang.toutiao.com
+DOMAIN,zzhc.vnet.cn
 DOMAIN-SUFFIX,go-mpulse
 DOMAIN-SUFFIX,09mk.cn
 DOMAIN-SUFFIX,1.letvlive.com
@@ -1581,6 +1584,7 @@ DOMAIN-SUFFIX,frozenpayerpregnant.com
 DOMAIN-SUFFIX,funnull.com
 DOMAIN-SUFFIX,funnull01.vip
 DOMAIN-SUFFIX,fxgate.baidu.com
+DOMAIN-SUFFIX,fxltsbl.com
 DOMAIN-SUFFIX,fyber.com
 DOMAIN-SUFFIX,fz.letv.com
 DOMAIN-SUFFIX,g-adnet.hiaiabc.com
